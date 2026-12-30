@@ -1,0 +1,20 @@
+[
+    {
+        "name": "获取用户列表",
+        "url": "https://jsonplaceholder.typicode.com/users",
+        "method": "GET",
+        "expected_status": 200
+    },
+    {
+        "name": "获取不存在的页面",
+        "url": "https://jsonplaceholder.typicode.com/not_exist_page",
+        "method": "GET",
+        "expected_status": 200
+    },
+    {
+        "name": "模拟超时接口",
+        "url": "https://httpbin.org/delay/5",
+        "method": "GET",
+        "expected_status": 200
+    }
+]
